@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="weblogo.png" alt="TSPR Logo" class="logo">
+      <h1>Welcome to TSPR</h1>
+      <p class="tagline">Where style meets security — your trusted shopping companion.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      
+    </ul>
+  </nav>
+
+  <h1>Featured Products</h1>
+  <div class="product">
+    <script>
+      function addToCart(productName, price) {
+        alert(productName + " has been added to your cart for ₹" + price + "!");
+      } 
+    </script>
+    <h2>Wireless Headphones - ₹2999</h2>
+    <img src="product1.jpg" width="500" height="500"><br>
+    <button onclick="addToCart('Wireless Headphones', 2999)" style="background-color: #7a4bc4; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold;">Add to Cart</button><br>
+    <h2>Smartwatch - ₹4999</h2>
+    <img src="product2.jpg" width="500" height="500"><br>
+    <button onclick="addToCart('Smartwatch', 4999)" style="background-color: #7a4bc4; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold;">Add to Cart</button><br>
+   <h2>Bluetooth Speaker - ₹1999</h2>
+    <img src="product3.webp" width="500" height="500"><br>
+
+    <button onclick="addToCart('Bluetooth Speaker', 1999)" style="background-color: #7a4bc4; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold;">Add to Cart</button><br>
+
+    <h2>Fitness Tracker - ₹2499</h2>
+    <img src="product4.jpg" width="500" height="500"><br>
+
+    <button onclick="addToCart('Fitness Tracker', 2499)" style="background-color: #7a4bc4; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold;">Add to Cart</button>
+
+  </div>
+  
+</body>
+</html>

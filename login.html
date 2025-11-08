@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="weblogo.png" alt="TSPR Logo" class="logo">
+      <h1>Welcome to TSPR</h1>
+      <p class="tagline">Where style meets security — your trusted shopping companion.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      
+    </ul>
+  </nav>
+  <center>
+  <h2>User Login</h2>
+  <form id="loginForm">
+    <table border ="1" cellpadding="20">
+      <tr>
+        <td>USERNAME:</td>
+        <td><input type="text" id="loginUsername" placeholder="Username" required></td>
+      </tr>
+      <tr>
+        <td>EMAIL:</td>
+        <td><input type="email" id="loginEmail" placeholder="Email" required></td>
+      </tr>
+      <tr>
+        <td>PASSWORD:</td>
+        <td><input type="password" id="loginPassword" placeholder="Password" required></td>
+      </tr>
+      <tr>
+        <td>PHONE NUMBER:</td>
+        <td><input type="tel" id="loginPhone" placeholder="Phone Number" required></td>
+      </tr>
+      <tr>
+        <td>GENDER:</td>
+        <td>
+    <select id="loginGender" required>
+      <option value="">Select Gender</option>   
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br>
+    <button type="submit">Login</button>
+  
+  </td>
+      </tr>
+    </table>
+  </form>
+  </center>
+  <script src="validation.js"></script>
+</body>
+</html> 

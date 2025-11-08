@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="weblogo.png" alt="TSPR Logo" class="logo">
+      <h1>Welcome to TSPR</h1>
+      <p class="tagline">Where style meets security — your trusted shopping companion.</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      
+    </ul>
+  </nav>
+  <h2>User Registration</h2>
+  <form id="registerForm">
+    <table border="1" cellpadding="10">
+      <tr>
+        <td>USERNAME:</td>
+        <td><input type="text" id="username" placeholder="Username" required></td>
+      </tr>
+      <tr>
+        <td>EMAIL:</td>
+        <td><input type="email" id="email" placeholder="Email" required></td>
+      </tr>
+      <tr>
+        <td>PASSWORD:</td>
+        <td><input type="password" id="password" placeholder="Password" required></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align: center;">
+          <button type="submit">Register</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+  <script src="validation.js"></script>
+</body>
+</html>
